@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green">#18A7A0</color>
+    <color name="green_dark">#21345B</color>
+    <color name="light_green">#E8F8F7</color>
+    <color name="screen_bg">#F6FAFC</color>
+    <color name="navy_soft">#2D426E</color>
+    <color name="coral_light">#D8F3F1</color>
+    <color name="text_dark">#202124</color>
+    <color name="text_light">#6B7280</color>
+    <color name="border">#D8E4EA</color>
+    <color name="white">#FFFFFF</color>
+</resources>
